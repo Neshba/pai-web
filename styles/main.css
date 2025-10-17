@@ -1,0 +1,33 @@
+:root {
+    --color-primario: #007BFF; /* Azul profesional */
+    --color-fondo: #f4f4f9;
+    --color-texto: #333;
+}
+
+/* Estilos de base y reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    color: var(--color-texto);
+    background-color: var(--color-fondo);
+}
+
+header#presentacion {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--color-primario);
+    color: white;
+}
+
+/* El diseño se ajusta al tamaño de pantalla (Responsive Design) */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}

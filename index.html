@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Nombre | Desarrollador Informático</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <header id="presentacion">
+        <h1>Tu Nombre Apellido</h1>
+        <p>Desarrollador enfocado en la web | HTML, CSS & JavaScript</p>
+    </header>
+
+    <main>
+        <section id="habilidades">
+            <h2>🛠️ Habilidades Técnicas</h2>
+            <div id="lista-habilidades"></div>
+        </section>
+
+        <section id="contacto">
+            <h2>✉️ Contacto</h2>
+            <form id="formulario-contacto">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" required>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <section id="cv-gamificado" style="display: none;">
+            </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Tu Nombre. Creado con código puro.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
